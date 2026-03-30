@@ -1,0 +1,142 @@
+# ============================================================
+#  VESPER ELECTION INTEL — .gitignore
+# ============================================================
+
+# ------------------------------------------------------------
+# SEGREDOS & CREDENCIAIS
+# ------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# Google Cloud / GCP
+credentials.json
+service_account*.json
+*-service-account.json
+application_default_credentials.json
+gcloud/
+.config/gcloud/
+
+# ------------------------------------------------------------
+# OUTPUTS GERADOS (não versionados — reproduzíveis via pipeline)
+# ------------------------------------------------------------
+outputs/
+!outputs/.gitkeep
+
+# ------------------------------------------------------------
+# PYTHON
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Distribuição / empacotamento
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+MANIFEST
+
+# Virtualenvs
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Instalações locais do pip
+pip-wheel-metadata/
+*.whl
+
+# Mypy / type checkers
+.mypy_cache/
+.dmypy.json
+.pyright/
+.pyre/
+
+# pytest / cobertura
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.cover
+nosetests.xml
+test-results/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# ------------------------------------------------------------
+# DADOS & CACHE
+# ------------------------------------------------------------
+# Cache de geocodificação (regenerável)
+**/.geocode_cache.json
+*.cache
+*.pkl
+*.parquet
+*.feather
+
+# Dados brutos (podem ser grandes ou sensíveis)
+data/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+
+# ------------------------------------------------------------
+# IDEs & EDITORES
+# ------------------------------------------------------------
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains (PyCharm, etc.)
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim / Emacs
+*.swp
+*.swo
+*~
+\#*\#
+.\#*
+
+# ------------------------------------------------------------
+# SISTEMA OPERACIONAL
+# ------------------------------------------------------------
+# Linux
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ------------------------------------------------------------
+# LOGS & TEMPORÁRIOS
+# ------------------------------------------------------------
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.orig
